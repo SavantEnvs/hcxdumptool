@@ -1,0 +1,4 @@
+packetcount=4 errorcount=0 errortxcount=0
+ap[0] maca=020000a1b2c3 essid="MayhemAP" essidlen=8 channel=6 rtfrequency=0 rtrssi=0 privacy=e akm=2 pcs=4 gcs=4 mfp=0 pmkid=+ m1=+ m1m2=+ m1m2m3=  beacon=1 proberesponse=0
+pcapng_bytes=528 pcapng_fnv=358acb41
+tx_bytes=0 tx_fnv=811c9dc5

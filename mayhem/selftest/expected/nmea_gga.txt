@@ -1,0 +1,2 @@
+nmeapackets=1 packets=0 fix=1 lat=4807.0381 lon=1131.0000 latitude=48.11730 longitude=11.51667 altitude=545.4M speed=0.0 pdop=0.0 hdop=0.0 vdop=0.0 ns=N ew=E
+nmea: $GPGGA,123519,4807.038,N,01131.000,E,1,08,0.9,545.4,M,46.9,M,,*47

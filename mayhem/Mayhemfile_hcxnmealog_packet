@@ -1,0 +1,9 @@
+project: savantenvs/hcxdumptool
+target: hcxnmealog_packet
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/hcxnmealog_packet/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_hcxnmealog_packet
+    libfuzzer: true
+    timeout: 5

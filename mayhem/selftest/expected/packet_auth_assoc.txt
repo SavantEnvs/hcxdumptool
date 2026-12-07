@@ -1,0 +1,4 @@
+packetcount=3 errorcount=0 errortxcount=0
+client[0] macc=02000011aa22 maca=020000a1b2c3
+pcapng_bytes=188 pcapng_fnv=8d284f23
+tx_bytes=287 tx_fnv=bf4126f3

@@ -1,0 +1,2 @@
+nmeapackets=1 packets=0 fix=0 lat=4807.0381 lon=1131.0000 latitude=48.11730 longitude=11.51667 altitude=0.0- speed=22.4 pdop=0.0 hdop=0.0 vdop=0.0 ns=E ew=N
+nmea: $GPRMC,123519,A,4807.038,N,01131.000,E,022.4,084.4,230394,003.1,W*6A

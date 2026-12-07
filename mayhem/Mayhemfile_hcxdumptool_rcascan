@@ -1,0 +1,9 @@
+project: savantenvs/hcxdumptool
+target: hcxdumptool_rcascan
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/hcxdumptool_rcascan/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_hcxdumptool_rcascan
+    libfuzzer: true
+    timeout: 5
